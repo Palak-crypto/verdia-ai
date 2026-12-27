@@ -14,7 +14,7 @@ Run the acceptance test below once after setup.
 Unzip the project (do not run it from inside the zip) and double-click **START.bat**.
 The first run needs internet: it installs Python 3.12 and Ollama with `winget` if missing, the Python
 packages, the embedding model and `llama3.2` (several GB in total). Later runs start the app directly
-and work offline. The browser opens at http://localhost:8501.
+and work offline. The browser opens at http://localhost:8502.
 
 It also sets `OLLAMA_NO_CLOUD=1` for your Windows user. If Ollama was already running, quit it from the
 system tray and run START.bat again so that the setting applies.

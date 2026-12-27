@@ -119,3 +119,7 @@ Chat history lasts for the browser session only. Intended for one user.
 ## Layout
 `app.py` screens · `assets/` theme · `config.py` settings · `modules/` PDF, chunking, embeddings, storage, retrieval, LLM, chat ·
 `tests/` · `sample_pdfs/` · `data/` your files · `vector_db/` index · `models/` embedding model
+
+<img width="1902" height="627" alt="Screenshot 2026-12-27 232637" src="https://github.com/user-attachments/assets/ec6e78cb-4c9a-4e94-8303-6fe50c3bc13a" />
+<img width="1885" height="723" alt="Screenshot 2026-12-27 232603" src="https://github.com/user-attachments/assets/abccd192-da9e-47e2-83b7-a6e36b3215fa" />
+

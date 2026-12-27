@@ -1,0 +1,19 @@
+[server]
+address = "127.0.0.1"      # this computer only; not visible to your network
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[client]
+toolbarMode = "minimal"    # hides the cloud "Deploy" button
+
+[theme]
+base = "light"
+primaryColor = "#174C35"
+backgroundColor = "#F7FBF7"
+secondaryBackgroundColor = "#E8F3E9"
+textColor = "#1D3328"
+borderColor = "#DCE9DE"
+baseRadius = "12px"
